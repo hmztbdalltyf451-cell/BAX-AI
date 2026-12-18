@@ -17,7 +17,7 @@ jobs:
           channel: stable
           cache: true
       - name: Generate Android project
-        run: flutter create . --platforms=android --org com.baxai
+        run: flutter create . --project-name=bax_ai --platforms=android --org com.baxai
       - name: Install dependencies
         run: flutter pub get
       - name: Build release APK
